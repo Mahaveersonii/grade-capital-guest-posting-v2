@@ -4423,6 +4423,30 @@
       "alt_topic_bullets": [],
       "linkedin_warmed": false,
       "notes": ""
+    },
+    {
+      "id": "9ae7141cc7c646ef862ed03d37668f4d",
+      "blog_name": "SAG IPL",
+      "blog_url": "https://sagipl.com",
+      "guest_post_url": "https://sagipl.com/contribute",
+      "editor_name": "",
+      "editor_email": "tech@sagipl.com",
+      "niche": "crypto",
+      "status": "new",
+      "found_date": "2026-12-29",
+      "pitch_date": null,
+      "follow_up_1_date": null,
+      "follow_up_2_date": null,
+      "breakup_date": null,
+      "article_sent_date": null,
+      "replied": false,
+      "reply_type": null,
+      "topic_title": null,
+      "topic_bullets": [],
+      "alt_topic_title": null,
+      "alt_topic_bullets": [],
+      "linkedin_warmed": false,
+      "notes": ""
     }
   ]
 }
